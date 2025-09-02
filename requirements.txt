@@ -1,0 +1,4 @@
+alpaca==1.0.0
+matplotlib==3.10.6
+pandas==2.3.2
+Requests==2.32.5
